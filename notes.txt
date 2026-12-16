@@ -237,3 +237,145 @@ Class - 1
         -> Install Python Interpreter 
 
         -> Install IDE (Integrated Development Environment) - VS CODE 
+
+
+Class - 2
+==========
+
+    -> Setup Python Environment 
+
+        -> Verify Python Installation 
+
+            -> Open Command Prompt / Open Terminal 
+
+                -> python --version 
+
+                    -> if it says python was not found, then start installing 
+
+
+        -> Install Python 
+
+            -> https://python.org 
+
+            -> Select Standalone Installer (exe)
+
+            -> Download and Install exe file 
+
+    
+    -> Where To Write Code ??
+
+        -> Command Line Mode (Not Recommended)
+
+            -> We Write Code In Command Prompt / Terminal 
+
+            -> Temporary, Once We Close Session, All Code Is Reset 
+
+            -> To Enter Command Line Mode 
+            
+                -> Open Command Prompt/Terminal type python Hit Enter
+
+
+        -> Script Mode (Recommended)
+
+            -> We Write Code In Files Using IDE's i.e Visual Studio Code (VS Code)
+
+            -> Permanent, Stored On Disk 
+
+            -> Install Python Extension In VS Code
+
+    
+    -> How To Write Code ??
+
+        -> Any Language Has Rules 
+
+        -> Likewise Any Programming Language Has Rules i.e Syntax 
+
+            -> print(a times b) - Syntax Error 
+
+            -> print(a * b) - No Errors 
+
+    
+        -> Comparing Programming Language With English Language
+        
+            -> i taking class now today at 7:00 AM now (incorrect)
+
+            -> i'm taking class today at 7:00 AM (correct)
+
+        
+        -> Learn English (Language)
+
+            -> English Has 26 Alphabets (abcd.......z)
+
+            -> Using These Alphabets, we learn words, and then 
+            complex sentences with Proper Grammar Over The Time  
+
+    
+        -> Learn Python (Programming Language)
+
+            -> Python Has 35 Keywords (Which are equivalent to English Alphabets)
+
+            -> Using These 35 Keywords We Form Statements Using Proper Syntax Over The Time 
+
+            -> List Of 35 Keywords
+
+                -> https://docs.python.org/3/reference/lexical_analysis.html#keywords
+
+                    False      await      else       import     pass
+                    None       break      except     in         raise
+                    True       class      finally    is         return
+                    and        continue   for        lambda     try
+                    as         def        from       nonlocal   while
+                    assert     del        global     not        with
+                    async      elif       if         or         yield
+
+                -> NOTE: All These Keywords, Holds Special Meaning To Python Interpreter
+
+    
+        -> When We Start Writing Code, We Can Ignore Code Execution Using # 
+
+            -> # Means Comment 
+
+        -> In Python We Have Functions, Which Does Some Task 
+
+            -> Function has a name function_name() 
+
+                -> NOTE: We Have print() - Designed To Print On Screen (stdout)
+
+            -> When Working With Text Data We Have Strings, They Will Be Represented Using 
+
+                -> We Use ' ' or " " To Represent Strings 
+
+
+    -> Identifiers 
+
+        -> An Identifier Is An Name Used To Uniquely Identify A Piece Of Data In Code
+
+            -> Variables 
+            
+            -> Functions 
+
+            -> Classes 
+
+            -> Objects 
+
+            -> Methods 
+
+            -> etc 
+
+        -> NOTE: Just Like PAN number / GST number, have certain rules 
+
+    -> Identifier Rules 
+
+            -> Can Contain 
+
+                -> Alphabets (a-z A-Z)
+                -> Digits (0-9)
+                -> Special Symbols (Only _ (underscore) is allowed)
+
+            -> Must Start With 
+
+                -> An Alphabet or _ (underscore)
+
+        -> NOTE: Best Practice, Always Use Proper Naming Conventions For Identifiers 
+
+        -> NOTE: Best Practice, Always Use UPPER CASE For Static Data (Fixed)
