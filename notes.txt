@@ -554,3 +554,156 @@ class - 3
                     -> Calculate EMI 
 
                     -> https://www.moneyseth.com/media/custom_blog/2021/05/05/emi-calculator_l9Xlp4V.png
+
+
+class - 4
+==========
+
+    -> Data Types 
+
+        -> Data Types are "Categorization" that defines, what kind of data a Variable can Hold 
+
+        -> Numeric Types 
+
+            -> int: 1,2,3,0,-1,-2 etc
+            
+            -> float: 1.5,2.5,1.0,-1.5 etc 
+
+            -> complex: In mathematics, a + ib, the algebraic form of a complex number
+
+                -> In Python we use same concept using a + bj 
+
+        -> Boolean Types 
+
+            -> bool: represents True / False 
+
+        -> NoneType 
+
+            -> NoneType: represents absence of value
+
+        -> String Type 
+
+            -> str: represents a sequence of characters enclosed in '' or ""
+
+    
+    -> Simple Data Types
+
+        -> Holds Single Value in a Variable
+
+    -> Complex Data Types 
+
+        -> Holds Multiple Values in a Variable
+
+
+    -> Complex Data Types 
+
+        -> Lists: List is a complex data type i.e it holds multiple values
+        and is represented using []
+
+        -> Tuples: Tuple is a complex data type i.e it holds multiple values
+        and is represented using ()
+
+        -> Sets: Set is a complex data type i.e it holds multiple values
+        and is represented using {}
+
+        -> Dictionaries: Dictionary is a complex data type i.e it holds multiple "key value" pairs
+        and is represented using {}
+
+
+        -> NOTE: All The Above Data Types We Discussed Are Pre-Defined Data Types 
+        i.e they are included in Standard Library 
+
+        -> NOTE: Based On Custom Requirements Coming From Customers, We Can Create 
+        Our Data Types 
+
+            -> Syntax 
+
+                class CustomDataType:
+                    statements 
+
+    
+    -> Type Conversion & Type Casting (Data Conversion) 
+
+        -> Type Conversion / Implicit Conversion [Automatic]
+
+            -> Conversion of one data type to another data type, Automatically by python 
+
+            -> Type Conversion is SAFE i.e NO DATA LOSS 
+
+
+        -> Type Casting / Explicit Conversion [Manual]
+
+            -> Conversion of one data type to another data type, Manually by Developer  
+
+            -> Type Casting is NOT SAFE i.e DATA LOSS 
+
+            -> Syntax 
+
+                -> using casting functions 
+
+                -> use data type function_name before variable_name / value 
+
+                    -> data_type(variable_name)
+                    -> data_type(value) i.e int(10.5)
+
+            
+
+    -> Control Structures / Control Statements 
+
+        -> Control Structures Helps You Determine The "Flow Of Execution"
+
+        -> Control Structures Allows You To 
+
+            -> Make Decisions 
+
+            -> Make Repetitions 
+
+    
+    -> Python Has Given Three Types Of Control Structures 
+
+        -> Conditional Structures (Making Decisions)
+
+        -> Looping Structures (Making Repetitions/Iteration Statements)
+
+        -> Branching Structures (Jump Statements)
+
+
+        -> NOTE: To Work With Control Structures, We Need "Indentation" Knowledge 
+
+
+    -> Indentation
+    
+        -> Indentation in Python is a  Mandatory Aspect of it's Syntax,
+        Used to define the "Structure" and "Hierarchy" in "Code Blocks"
+
+            -> Statement: Single Line Of Code 
+
+            -> Block: Multiple Lines Of Statements 
+
+        -> Unlike Other Programming Language that use Curly Braces {} or Keywords 
+        to define block of code, Python entirely relies on Spaces For Indentation 
+
+            -> Using Space as Indentation 
+
+        -> NOTE: Understanding Indentation means 
+
+            -> When to use Space 
+            -> When Not to use Space 
+            -> How many spaces to use
+
+        -> NOTE: Python Allows for any "Consistent Number Of Spaces"  
+        the widely accepted and Recommended standard is 4 Spaces (tab)
+
+            -> When to use Space ? 
+
+                -> When We Write Block Of Code (:)
+
+            -> When Not to use Space ? 
+
+                -> Single Line Statement
+
+            -> How many spaces to use ? 
+
+                -> At least One Space, Recommended is 4 Spaces (tab) 
+
+                
