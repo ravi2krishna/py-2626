@@ -706,4 +706,135 @@ class - 4
 
                 -> At least One Space, Recommended is 4 Spaces (tab) 
 
+class - 5
+==========               
+
+    -> Conditional Structures (Making Decisions)
+
+        -> if 
+
+            -> Runs A Block Of Code, If The Condition Is True
+
+            -> Syntax 
+
+                if Condition:
+                    block_of_code/Statements 
+
+        
+        -> if else 
+
+        -> runs a block of code, if the condition is True 
+        runs another block of code, if the condition is False 
+
+            -> Syntax
+
+                    if condition:
+                        block of code
+                    else:
+                        block of code
+
+        -> NOTE: input() function, reads the input from user and
+        stores the value as a String
+
+            -> https://designsystem.line.me/static/989c0c2f26933a20e563ef14c5e949d9/73f08/text_input_10_72f1c20992.png
+
+    
+        -> Interpolation 
+
+            -> Interpolation technique replaces, place holders with actual values dynamically
+
+            -> Using "f-strings" (Formatted String Literals)
+
+                -> We use f with print() and {} as place holders
+
+                -> https://printitnice.com/wp-content/uploads/2024/06/stkr22d023-01.webp
+
+        
+        -> Conditional Expression 
+
+            -> Conditional Expression provides a concise way(short hand code)
+            to write if else condition in one single line 
+
+            -> NOTE: It evaluates a condition and returns one of two values 
+            based on whether the condition is True or False.
+
+            -> Syntax 
                 
+                value_if_true if condition else value_if_false 
+
+
+    -> elif ladder 
+
+        -> elif is keyword that stands for else if 
+
+        -> It is used in conditional statements to check "multiple conditions"
+        sequentially after an initial if statement
+
+            -> Syntax
+
+                if condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                else:
+                    statements
+
+    -> match case 
+
+        -> The match/case statement (introduced in Python 3.10) is used for 
+        structural "pattern matching" 
+
+        -> In other languages we call it as switch case
+
+        -> Syntax 
+
+            match expression:
+                case pattern_1:
+                    # code block 1    
+                case pattern_2:
+                    # code block 2
+                case pattern_3:
+                    # code block 3
+                .
+                .
+                .
+                case _:
+                    # default code block
+
+        -> NOTE: Use match case when:
+
+            -> You are comparing one variable, Against fixed constant values
+                
+            Like:
+                Menu options(CRUD)
+                Days
+                Status codes
+                Roles
+
+
+        -> NOTE: Use elif when: 
+        
+            -> you are checking conditions 
+
+            Like: 
+                Marks >= 90
+                Age >= 18
+                Salary >= 50000
+
+    
+    -> Nested Conditionals 
+
+        -> Conditionals inside Conditionals
+
+        -> This allows the program to evaluate multiple criteria sequentially, 
+        where the inner condition is only checked if the outer condition is true. 
+
+    -> NOTE: Work On "conditionals_tasks.md" file which you can access from GitHub Link 
+
+        -> https://github.com/ravi2krishna/py-2626/tree/main/05_control_stmts
